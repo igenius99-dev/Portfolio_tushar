@@ -1,6 +1,31 @@
 {
   "career": [
     {
+      "name": "ISA",
+      "href": "https://isa-hazel.vercel.app/",
+      "title": "",
+      "logo": "/img/ISA.png",
+      "start": "Oct 2025",
+      "end": "Current",
+      "description": [
+        "Engineered RESTful API endpoints using Java, Spring Boot, and Hibernate (JPA) to power housing listing creation, filtering, and retrieval, reducing average response time by 35% and supporting 1,000+ daily requests.",
+        "Designed and optimized PostgreSQL database schema (indexes, normalized relations, query tuning) integrated with JDBC and Spring Data, improving query performance by 50% and reducing data inconsistencies by 40%."
+      ]
+    },
+    {
+      "name": "Department of Physics, Arizona State University",
+      "href": "https://physics.asu.edu/",
+      "title": "Backend Developer",
+      "logo": "/img/deptOfPhy.png",
+      "start": "Apr 2023",
+      "end": "Oct 2025",
+      "description": [
+        "Developed and maintained a Java-based backend using JDBC, SQL transactions, and layered architecture to manage asset and space allocation, adopted by 50+ staff and supporting 1,000+ students, saving the department $10K+/year.",
+        "Improved backend performance by introducing Java multithreading (Executors, synchronization, asynchronous tasks) and optimizing I/O paths, achieving 45% faster response times under concurrent load.",
+        "Increased system reliability through structured exception handling, centralized logging, and application of design patterns, maintaining 99.9% uptime and reducing operational escalations by 35%."
+      ]
+    },
+    {
       "name": "HackHarvard 2025",
       "href": "https://devpost.com/software/carboncompass-hyqob0?_gl=1*2j7cwt*_gcl_au*MTY0MzMyOTkwNC4xNzU5MDAyOTU4*_ga*NTkxOTA2NzYyLjE3NTkwMDI5NTk.*_ga_0YHJK3Y10M*czE3NjA5MzM3OTEkbzIyJGcxJHQxNzYwOTMzOTY5JGo2MCRsMCRoMA..",
       "title": "Winner",
@@ -21,22 +46,12 @@
       "start": "May 2025",
       "end": "Aug 2025",
       "description": [
-        "Built and deployed a cross-platform attendance app with React Native, Node.js, and Firebase, enabling 400+ drivers and supervisors to log shifts, reducing payroll discrepancies by 25%.",
-        "Developed a web dashboard using React, Express.js, and MySQL, deployed on AWS EC2 with Nginx, giving managers real-time access to attendance, saving an estimated $50K annually by reducing overtime disputes."
+        "Built backend services using Java to automate attendance processing and reporting workflows, reducing manual reconciliation errors by 30%.",
+        "Designed and implemented Java REST APIs with transactional validation and role-based access control to stabilize payroll data for 400+ drivers, saving 10+ hours/week of administrative effort.",
+        "Implemented scheduled background jobs and idempotent processing in Java to synchronize attendance, calendar, and notification systems across 400+ users"
       ]
     },
-    {
-      "name": "Department of Physics, Arizona State University",
-      "href": "https://physics.asu.edu/",
-      "title": "Backend Developer",
-      "logo": "/img/deptOfPhy.png",
-      "start": "Apr 2023",
-      "end": "Oct 2025",
-      "description": [
-        "Built and deployed a space/asset management system with SQL, Node.js, Express, and AWS EC2, used by 50+ staff to support 1,000+ students, saving the department $10K+ annually.",     
-        "Created RESTful APIs with Express on a secure MongoDB backend to streamline reporting and workflows, cutting manual admin work by 40%."
-      ]
-    },
+
     {
       "name": "Ford",
       "href": "https://www.ford.com/",

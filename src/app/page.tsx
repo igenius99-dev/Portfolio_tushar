@@ -95,7 +95,9 @@ export default function Home() {
         initial={{ opacity: 0, y: 30 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6, delay: 0.6 }}
-      ></motion.div>
+      >
+        <Experience />
+      </motion.div>
 
       <motion.section
         className="flex flex-col gap-8"
