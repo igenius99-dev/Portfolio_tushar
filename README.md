@@ -59,6 +59,7 @@ Notes:
 
 - The vector store expects 1536‑dimensional embeddings (`text-embedding-3-small`).
 - Redis is optional but recommended for caching chat responses.
+- **Vercel:** `npm run build` runs `scripts/generate.ts`; set the same secrets there as in `.env.local`. After changing Upstash Redis, update `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` on Vercel or the old REST hostname can fail DNS (`ENOTFOUND`) during build.
 
 ## Scripts
 

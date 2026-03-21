@@ -8,11 +8,30 @@ import { TextLoader } from "langchain/document_loaders/fs/text";
 import { RecursiveCharacterTextSplitter } from "langchain/text_splitter";
 import { getEmbeddingsCollection, getVectorStore } from "../src/lib/vectordb";
 
+async function flushLangchainCache() {
+  const url = process.env.UPSTASH_REDIS_REST_URL;
+  const token = process.env.UPSTASH_REDIS_REST_TOKEN;
+  if (!url?.trim() || !token?.trim()) {
+    console.warn(
+      "[gen] Skipping Redis flush: UPSTASH_REDIS_REST_URL / UPSTASH_REDIS_REST_TOKEN not set.",
+    );
+    return;
+  }
+  try {
+    await Redis.fromEnv().flushdb();
+  } catch (e) {
+    console.warn(
+      "[gen] Redis flush failed (stale URL on Vercel, DNS, or network). Continuing without clearing cache.",
+      e instanceof Error ? e.message : e,
+    );
+  }
+}
+
 async function generateEmbeddings() {
   const vectorStore = await getVectorStore();
   // clear existing data
   (await getEmbeddingsCollection()).deleteMany({});
-  (await Redis.fromEnv()).flushdb();
+  await flushLangchainCache();
 
   const routeLoader = new DirectoryLoader(
     "src/app",
