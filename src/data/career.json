@@ -50,19 +50,6 @@
         "Designed and implemented Java REST APIs with transactional validation and role-based access control to stabilize payroll data for 400+ drivers, saving 10+ hours/week of administrative effort.",
         "Implemented scheduled background jobs and idempotent processing in Java to synchronize attendance, calendar, and notification systems across 400+ users"
       ]
-    },
-
-    {
-      "name": "Ford",
-      "href": "https://www.ford.com/",
-      "title": "Software Developer Intern",
-      "logo": "/img/ford.jpg",
-      "start": "May 2024",
-      "end": "Aug 2024",
-      "description": [
-        "Reduced API response latency by 40% by refactoring legacy endpoints into microservices using Java + Spring Boot and introducing asynchronous processing, enabling fleet and commercial services to improve system throughput.",
-        "Improved deployment efficiency by automating backend service rollouts using Docker and Kubernetes on Ford’s cloud platform, which reduced manual errors and sped up release cycles by 20%."
-      ]
     }
   ]
 }
