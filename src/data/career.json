@@ -8,8 +8,8 @@
       "start": "Oct 2025",
       "end": "Current",
       "description": [
-        "Engineered RESTful API endpoints using Java, Spring Boot, and Hibernate (JPA) to power housing listing creation, filtering, and retrieval, reducing average response time by 35% and supporting 1,000+ daily requests.",
-        "Designed and optimized PostgreSQL database schema (indexes, normalized relations, query tuning) integrated with JDBC and Spring Data, improving query performance by 50% and reducing data inconsistencies by 40%."
+        "Engineered RESTful API endpoints using Java, Hibernate (JPA) and Kafka to power housing listing creation, established CI/CD (github actions) and deployed on EC2 using docker and kubernetes.",
+        "Designed and optimized PostgreSQL database schema (indexes, normalized relations, query tuning) integrated with JDBC and Spring Data, Postman/Swagger for testing, improving query performance by 50%."
       ]
     },
     {
@@ -20,9 +20,9 @@
       "start": "Apr 2023",
       "end": "Oct 2025",
       "description": [
-        "Developed and maintained a Java-based backend using JDBC, SQL transactions, and layered architecture to manage asset and space allocation, adopted by 50+ staff and supporting 1,000+ students, saving the department $10K+/year.",
-        "Improved backend performance by introducing Java multithreading (Executors, synchronization, asynchronous tasks) and optimizing I/O paths, achieving 45% faster response times under concurrent load.",
-        "Increased system reliability through structured exception handling, centralized logging, and application of design patterns, maintaining 99.9% uptime and reducing operational escalations by 35%."
+        "Improved UI/UX and backend performance by introducing Java multithreading (Executors, synchronization, asynchronous tasks) and optimizing I/O paths, achieving 45% faster response times under concurrent load.",
+        "Increased system reliability through structured exception handling, centralized logging, and application of design patterns, maintaining 99.9% uptime and reducing operational escalations by 35%.",
+        "Reduced cloud storage costs and improved data control by migrating from cloud blob storage to on-prem NAS infrastructure using TrueNAS with optimized backup, replication, and access control mechanisms."
       ]
     },
     {
@@ -41,14 +41,25 @@
     {
       "name": "SS Transways",
       "href": "https://sstranswaysindia.com/",
-      "title": "Software Engineer Intern",
+      "title": "Software Engineering Intern",
       "logo": "/img/sstransways.png",
       "start": "May 2025",
       "end": "Aug 2025",
       "description": [
-        "Built backend services using Java to automate attendance processing and reporting workflows, reducing manual reconciliation errors by 30%.",
         "Designed and implemented Java REST APIs with transactional validation and role-based access control to stabilize payroll data for 400+ drivers, saving 10+ hours/week of administrative effort.",
         "Implemented scheduled background jobs and idempotent processing in Java to synchronize attendance, calendar, and notification systems across 400+ users"
+      ]
+    },
+    {
+      "name": "Ford Motors",
+      "href": "",
+      "title": "Software Engineering Intern",
+      "logo": "/img/ford.jpg",
+      "start": "May 2024",
+      "end": "Aug 2024",
+      "description": [
+        "Built backend services using Java and CI/CD with Docker, Nginx and AWS deployment(Rate limiting, Reverse Proxy, LB) to scale attendance app to 800+ company users.",
+        "Designed and implemented Java REST APIs with transactional validation and role-based access control to stabilize payroll data for 400+ drivers, saving 10+ hours/week of administrative effort."
       ]
     }
   ]
