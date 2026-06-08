@@ -6,7 +6,7 @@
       "title": "Software Developer",
       "logo": "/img/ISA.png",
       "start": "Oct 2025",
-      "end": "Current",
+      "end": "May 2026",
       "description": [
         "Engineered RESTful API endpoints using Java, Hibernate (JPA) and Kafka to power housing listing creation, established CI/CD (github actions) and deployed on EC2 using docker and kubernetes.",
         "Designed and optimized PostgreSQL database schema (indexes, normalized relations, query tuning) integrated with JDBC and Spring Data, Postman/Swagger for testing, improving query performance by 50%."
