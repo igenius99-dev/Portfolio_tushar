@@ -1,15 +1,16 @@
 {
   "career": [
     {
-      "name": "ISA",
-      "href": "",
-      "title": "Software Developer",
-      "logo": "/img/ISA.png",
-      "start": "Oct 2025",
-      "end": "May 2026",
+      "name": "SS Transways",
+      "href": "https://sstranswaysindia.com/",
+      "title": "Software Engineering Intern",
+      "logo": "/img/sstransways.png",
+      "start": "Dec 2025",
+      "end": "Present",
       "description": [
-        "Engineered RESTful API endpoints using Java, Hibernate (JPA) and Kafka to power housing listing creation, established CI/CD (github actions) and deployed on EC2 using docker and kubernetes.",
-        "Designed and optimized PostgreSQL database schema (indexes, normalized relations, query tuning) integrated with JDBC and Spring Data, Postman/Swagger for testing, improving query performance by 50%."
+        "Built an agentic document-ingestion harness using LangGraph.js, AWS S3/SQS, and OpenAI to automatically process compliance licenses, contracts, and operational documents for a 500+ employee trucking organization.",
+        "Automated document parsing, classification, metadata extraction, and chunking using Unstructured, AWS Textract, OpenAI Structured Outputs, Pydantic, and LlamaIndex, enabling continuous ingestion of newly uploaded project and employee compliance documents.",
+        "Implemented semantic retrieval and agentic RAG by generating text-embedding-3 embeddings, storing vectors in DataStax Astra DB, and combining vector search and Cohere Rerank for context-aware document retrieval."
       ]
     },
     {
@@ -36,18 +37,6 @@
         "Developed a full-stack sustainable real estate intelligence platform using Next.js 15, Cloudflare Workers, and AI to analyze 2.8K+ commercial buildings in Cambridge, MA.",
         "Implemented real-time 3D building visualization and a conversational AI interface for interactive, data-driven sustainability recommendations.",
         "Architected a serverless microservices backend processing geospatial and environmental metrics with sub-200 ms AI responses and scalable concurrent session handling."
-      ]
-    },
-    {
-      "name": "SS Transways",
-      "href": "https://sstranswaysindia.com/",
-      "title": "Software Engineering Intern",
-      "logo": "/img/sstransways.png",
-      "start": "May 2025",
-      "end": "Aug 2025",
-      "description": [
-        "Designed and implemented Java REST APIs with transactional validation and role-based access control to stabilize payroll data for 400+ drivers, saving 10+ hours/week of administrative effort.",
-        "Implemented scheduled background jobs and idempotent processing in Java to synchronize attendance, calendar, and notification systems across 400+ users"
       ]
     },
     {
